@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: customer-service
+
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+

@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: auth-service
+
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+server:
+  port: 8090
+
